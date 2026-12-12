@@ -1,4 +1,6 @@
 <!-- mcp-name: io.github.420247jake/session-forge -->
+> ⚠️ **Retired — do not use.** This project is no longer maintained and has a known security issue: a path traversal flaw (CWE-22) in `full_context_recall` (`memory_md_path`) that can read arbitrary files. The npm packages are deprecated. Please uninstall `session-forge`, `session-forge-hub`, and `session-forge-reporter`.
+
 # session-forge
 
 **Never start from zero.** Persistent session intelligence for AI coding assistants.
